@@ -21,6 +21,8 @@ npm i
 ## Declaring a Connection Pool at the [Application](https://github.com/do-/node-doix/wiki/Application) Level
 
 ```js
+const MongoDB = require ('doix-mongodb')
+
 module.exports = class extends Application {
 
   constructor (conf, logger) {				
