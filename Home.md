@@ -10,7 +10,7 @@ In your package.js:
     "doix-mongodb": "^1.0.0"
 ...
   },
-```json
+```
 
 Then,
 
