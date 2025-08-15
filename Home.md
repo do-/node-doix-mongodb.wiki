@@ -30,9 +30,11 @@ await this.mongo.bulkWrite (collectionName, listOfDocuments, options)
 ```
 
 # Methods
+## bulkWrite
+For MongoDB 8+, a shortcut for the underlying driver's [`bulkWrite`](https://www.geeksforgeeks.org/node-js/mongoose-document-model-bulkwrite-api/). Otherwise, an emulation using [`Promise.all ()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all).
+
 ## insertMany
-Shortcut for the driver's [`insertMany`](https://github.com/mongodb/node-mongodb-native?tab=readme-ov-file#insert-a-document).
+Shortcut for the underlying driver's [`insertMany`](https://github.com/mongodb/node-mongodb-native?tab=readme-ov-file#insert-a-document).
 
 ## updateOne 
-Shortcut for the driver's [`updateOne`](https://github.com/mongodb/node-mongodb-native?tab=readme-ov-file#update-a-document).
-
+Shortcut for the underlying driver's [`updateOne`](https://github.com/mongodb/node-mongodb-native?tab=readme-ov-file#update-a-document).
