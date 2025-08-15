@@ -17,6 +17,7 @@ module.exports = class extends Application {
     },
     //...
   }
+}
 ```
 
 ## Writing Data from a [Workflow](https://github.com/do-/node-doix?tab=readme-ov-file#the-workflow) Module
