@@ -28,3 +28,11 @@ await this.mongo.updateOne (collectionName, filter, singleDocument, options)
 
 await this.mongo.bulkWrite (collectionName, listOfDocuments, options)
 ```
+
+# Methods
+## insertMany
+Shortcut for the driver's [`insertMany`](https://github.com/mongodb/node-mongodb-native?tab=readme-ov-file#insert-a-document).
+
+## updateOne 
+Shortcut for the driver's [`updateOne`](https://github.com/mongodb/node-mongodb-native?tab=readme-ov-file#update-a-document).
+
