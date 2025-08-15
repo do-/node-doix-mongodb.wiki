@@ -22,9 +22,9 @@ module.exports = class extends Application {
 ## Writing Data from a Module
 
 ```js
-await this.mongo.insertMany (collectionName, document)
+await this.mongo.insertMany (collectionName, listOfDocuments)
 
-await this.mongo.updateOne (collectionName, filter, document, options)
+await this.mongo.updateOne (collectionName, filter, singleDocument, options)
 
-await this.mongo.bulkWrite (collectionName, documents, options)
+await this.mongo.bulkWrite (collectionName, listOfDocuments, options)
 ```
