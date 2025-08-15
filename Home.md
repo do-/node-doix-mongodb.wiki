@@ -4,11 +4,13 @@
 ## Adding to the project
 In your package.js:
 
+```json
   "peerDependencies": {
 ...
     "doix-mongodb": "^1.0.0"
 ...
   },
+```json
 
 Then,
 
