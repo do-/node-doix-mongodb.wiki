@@ -55,8 +55,14 @@ const a = await (await mongo.find (collectionName, filter)).toArray () // sic: `
 ## bulkWrite
 For MongoDB 8+, a shortcut for the underlying driver's [`bulkWrite`](https://www.geeksforgeeks.org/node-js/mongoose-document-model-bulkwrite-api/). Otherwise, an emulation using [`Promise.all ()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all).
 
+
 ## insertMany
 Shortcut for the underlying driver's [`insertMany`](https://github.com/mongodb/node-mongodb-native?tab=readme-ov-file#insert-a-document).
+
+## find
+Shortcut for the underlying driver's [`find`](https://github.com/mongodb/node-mongodb-native?tab=readme-ov-file#find-documents-with-a-query-filter).
+
+Note: here, the `.find ()` method is asynchronous and so is its result's `.toArray ()`. So you need double `await` when using `.toArray ()`.
 
 ## updateOne 
 Shortcut for the underlying driver's [`updateOne`](https://github.com/mongodb/node-mongodb-native?tab=readme-ov-file#update-a-document).
