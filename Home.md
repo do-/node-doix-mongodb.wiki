@@ -48,7 +48,7 @@ await this.mongo.updateOne (collectionName, filter, singleDocument, options)
 
 await this.mongo.bulkWrite (collectionName, listOfDocuments, options)
 
-const a = await (await mongo.find (collectionName, filter)).toArray () // sic: `await` bis
+const documents = await (await mongo.find (collectionName, filter)).toArray () // sic: `await` bis
 ```
 
 # Methods
@@ -62,7 +62,7 @@ Shortcut for the underlying driver's [`insertMany`](https://github.com/mongodb/n
 ## find
 Shortcut for the underlying driver's [`find`](https://github.com/mongodb/node-mongodb-native?tab=readme-ov-file#find-documents-with-a-query-filter).
 
-Note: here, the `.find ()` method is asynchronous and so is its result's `.toArray ()`. So you need double `await` when using `.toArray ()`.
+Note: here, the `.find ()` method is asynchronous and so is its result's `.toArray ()`. So you need double `await` when using `.toArray ()` (see the example above).
 
 ## updateOne 
 Shortcut for the underlying driver's [`updateOne`](https://github.com/mongodb/node-mongodb-native?tab=readme-ov-file#update-a-document).
