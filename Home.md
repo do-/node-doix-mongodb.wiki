@@ -7,7 +7,7 @@ In your package.js:
 ```json
   "peerDependencies": {
 ...
-    "doix-mongodb": "^1.0.0"
+    "doix-mongodb": "^1.0.6"
 ...
   },
 ```
@@ -47,6 +47,8 @@ await this.mongo.insertMany (collectionName, listOfDocuments)
 await this.mongo.updateOne (collectionName, filter, singleDocument, options)
 
 await this.mongo.bulkWrite (collectionName, listOfDocuments, options)
+
+const a = await (await mongo.find (collectionName, filter)).toArray () // sic: `await` bis
 ```
 
 # Methods
